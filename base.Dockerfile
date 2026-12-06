@@ -10,7 +10,7 @@ RUN pip install -r requirements.txt
 # Adding temporary build of discord.py to resolve some issues
 RUN git clone https://github.com/Rapptz/discord.py /bot/discord-py-build-dir
 WORKDIR /bot/discord-py-build-dir
-RUN pip install -U .[voice]
+RUN pip install -U ".[voice]" "davey>=0.1.7,<0.2"
 WORKDIR /bot
 
 # Adding the shared files
